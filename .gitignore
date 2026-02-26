@@ -1,0 +1,21 @@
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# LightRAG / Vector Databases
+data/graph/lightrag_workspace/
+*.json
+*.graphml
+
+# MacOS
+.DS_Store
+
+# Local Env Vars
+.env
