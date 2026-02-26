@@ -1,24 +1,24 @@
-# The Local Sentinel 🛡️
+# The Local Sentinel
 
 A fully private, action-oriented research agent designed to run entirely locally on Apple Silicon (M-Series processors). The Local Sentinel fuses the advanced reasoning of **Llama 3.1 8B**, the contextual awareness of **GraphRAG (via LightRAG)**, and the autonomous execution capabilities of **SmolAgents & FastMCP**.
 
 ## Features
 
-- 🔒 **100% Privacy Preserving**: Completely offline execution using `ollama`. No external API calls are made for the core LLM inference or embeddings.
-- 🧠 **Agentic RAG**: Beyond semantic search, the agent explores local subgraph relations dynamically using explicit LightRAG tools to synthesize multi-hop complex answers.
-- ⚡ **Action Layer (MCP)**: Utilizes the Model Context Protocol (`fastmcp`) to enable the agent to intelligently query the local file system and execute terminal commands securely.
-- 🎨 **Multiple Interfaces**: Interact with the agent natively via the terminal, through an aesthetically pleasing dark-mode **Streamlit app**, or via an OpenAI-compatible endpoint connected to **Open WebUI**.
+- **100% Privacy Preserving**: Completely offline execution using `ollama`. No external API calls are made for the core LLM inference or embeddings.
+- **Agentic RAG**: Beyond semantic search, the agent explores local subgraph relations dynamically using explicit LightRAG tools to synthesize multi-hop complex answers.
+- **Action Layer (MCP)**: Utilizes the Model Context Protocol (`fastmcp`) to enable the agent to intelligently query the local file system and execute terminal commands securely.
+- **Multiple Interfaces**: Interact with the agent natively via the terminal, through an aesthetically pleasing dark-mode **Streamlit app**, or via an OpenAI-compatible endpoint connected to **Open WebUI**.
 
 ---
 
-## 🏗️ Architecture Stack
+## Architecture Stack
 
 *   **Brain / Orchestrator**: `smolagents` driving `llama3.1:8b`
 *   **Knowledge Representation**: `lightrag-hku` (Hybrid vector DB + Graph ML) using `bge-m3` for dense knowledge retrival.
 *   **Tooling Integration**: `fastmcp`
 *   **User Interface**: `streamlit` & `docker` (Open WebUI)
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```text
 RAG2.0/
@@ -38,7 +38,7 @@ RAG2.0/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -101,7 +101,7 @@ docker-compose up -d
 
 ---
 
-## 🛠️ Modifying the Agent
+## Modifying the Agent
 
 - **Adding New Commands**: To give the agent new capabilities, head to `src/action_layer.py` and register new Python functions with the `@mcp.tool()` decorator.
 - **Tweaking Graph Extraction**: Modify `src/knowledge_layer.py` to change the chunk size, graph extraction models, or vector databases used by LightRAG.
